@@ -1,0 +1,60 @@
+name: quran_reflection_journey
+description: Quran Reflection Journey Mobile Application
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Firebase Authentication & Firestore
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  # Cloudinary HTTP Upload
+  http: ^1.7.0
+  # Excel Generation, Local Storage & Sharing
+  excel: ^4.0.6
+  path_provider: ^2.1.4
+  open_filex: ^4.5.0
+  share_plus: ^10.1.2
+  # UI, Fonts, Charts & URL Launching
+  google_fonts: ^6.2.1
+  fl_chart: ^0.69.0
+  url_launcher: ^6.3.1
+  intl: ^0.19.0
+  dropdown_search: ^6.0.1
+  # Weekly Heads-Up Notifications
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.9.4
+  universal_html: ^2.3.0
+  image_picker: ^1.2.4
+  file_picker: ^11.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - lib/assets/images/qrj_logo.jpeg
+    - lib/assets/images/app_icon.jpeg
+    - lib/assets/images/qrj_qr_code.jpeg
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  remove_alpha_ios: true
+  image_path: "lib/assets/images/app_icon.jpeg"
+  adaptive_icon_background: "#2C1810"
+  adaptive_icon_foreground: "lib/assets/images/app_icon.jpeg"
+  web:
+    generate: true
+    image_path: "lib/assets/images/app_icon.jpeg"
+    background_color: "#2C1810"
+    theme_color: "#2C1810"

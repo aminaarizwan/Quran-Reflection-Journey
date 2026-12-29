@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "737268512782",
+    "project_id": "quran-reflection-journey-b5ad3",
+    "storage_bucket": "quran-reflection-journey-b5ad3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:737268512782:android:1f853f074a1cb6fc2fe45f",
+        "android_client_info": {
+          "package_name": "com.example.quran_reflection_journey"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "737268512782-gdqp1hilfj9hr1cerscrsatr7dfpluni.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBk0Okc5vcbYrurRngEE6YYmR8cjtsT1Yc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "737268512782-gdqp1hilfj9hr1cerscrsatr7dfpluni.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
