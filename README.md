@@ -14,7 +14,7 @@ One-tap exportable session reports (Excel and photo sign-in)
 
 100% paperless session tracking
 
-Tech Stack
+# Tech Stack
 
 Frontend: Flutter (Dart)
 
@@ -24,18 +24,18 @@ Database: Cloud Firestore (with offline persistence enabled)
 
 Fonts and UI: Google Fonts (Poppins and Great Vibes)
 
-Getting Started
+# Getting Started
 https://github.com/aminaarizwan/Quran-Reflection-Journey
 Open the project folder:
 cd quran-reflection-journey
 
-Install dependencies:
+# Install dependencies:
 flutter pub get
 
-Run the app:
+# Run the app:
 flutter run
 
-Credits
+# Credits
 
 Presented by: Amina Rizwan (FA24-BCS-148)
 
@@ -43,4 +43,5 @@ Instructor: Sir Ali Sher Kashif
 
 Campus: Department of Computer Science, COMSATS University Islamabad, Sahiwal Campus
 
-Quran Reflection Journey Hosting URL: https://quran-reflection-journey-b5ad3.web.app/
+# Quran Reflection Journey Hosting URL: 
+https://quran-reflection-journey-b5ad3.web.app/
